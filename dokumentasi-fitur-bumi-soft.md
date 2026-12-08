@@ -4,7 +4,7 @@
 
 Setiap fitur memakai format yang sama:
 
-* **Group**, **Modul** dan **Fitur** (sama dengan Daftar Isi)
+* **Modul** dan **Fitur**
 * **Informasi** (5 pertanyaan): (1) mengapa fitur dibuat dan masalah apa yang diselesaikan, (2) fungsi utama, (3) langkah penggunaan, (4) aturan dan batasan, (5) pengaruh ke transaksi atau modul lain.
 
 Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokumen "Pertanyaan Untuk Pak Theo". Bila suatu hal belum ada jawabannya, tertulis **"Belum terdokumentasi"**.
@@ -13,17 +13,13 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ### Daftar Isi
 
-<table><thead><tr><th width="116.400146484375">No</th><th width="130.199951171875">Group</th><th>Modul</th><th>Fitur</th></tr></thead><tbody><tr><td>1</td><td>All Module </td><td>Laporan Minus <br>Laporan Bank Harian <br>Laporan PR Harian <br>Laporan Biaya FA Pemakaian <br>Laporan Biaya FA PP <br>Laporan Biaya Tahunan FA PP <br>Laporan Bon Gantung <br>Laporan Stock Materai <br>Laporan LPB Harian <br>Laporan Pengajuan Totalan <br>Laporan Kartu PR <br>Laporan Kartu PR Supplier <br>Laporan Faktur <br>Laporan Rekap Penerimaan IBS <br>Laporan Bon Gantung <br>Laporan Stock Materai <br>Laporan Produksi <br>Laporan Minyak <br>Laporan Limbah <br>Laporan Angkutan <br>Laporan Batu Bara <br>Laporan Stock Minus </td><td>Kirim Link</td></tr><tr><td>2</td><td>All Module </td><td>DP Bahan Baku <br>PO Packing <br>PO Batu Bara <br>Perintah bayar bahan baku <br>Perintah bayar bahan baku direksi <br>Perintah Bayar sparepart <br>Perintah Bayar Aktiva <br>Perintah Bayar Limbah <br>Perintah Bayar Lain <br>Perintah Bayar Kas Besar <br>Perintah Bayar Kas Kecil <br>Perintah Bayar Kas Operasional <br>Perintah Bayar Lain Bank <br>Perintah Bayar Packing <br>Perintah Bayar Batubara <br>Perintah Penagihan packing <br>Perintah Bayar Minyak <br>Bon Gantung <br>Bon Gantung kas besar <br>Bon Gantung kas kecil <br>Bon Materai <br>Perintah Bayar angkutan penjualan <br>Pengeluaran Limbah <br>Perintah Bayar Limbah <br>PR Aktiva <br>DP Aktiva <br>DP Fish Oil <br>DP Penjualan </td><td>Request Approval</td></tr><tr><td>3</td><td>Archive </td><td>Approval Limit</td><td>Approval Limit</td></tr><tr><td>4</td><td>Archive </td><td>Archive Database </td><td>Archive Database</td></tr><tr><td>5</td><td>Archive </td><td>Locking Period </td><td>Locking Period</td></tr><tr><td>6</td><td>Archive </td><td>COA Flow </td><td>COA Flow</td></tr><tr><td>7</td><td>Master </td><td>Cabang </td><td>COA Cabang</td></tr><tr><td>8</td><td>COA </td><td>Chart of Account </td><td>Chart of Account</td></tr><tr><td>9</td><td>Pembelian </td><td>LPB Bahan Baku </td><td>Import Data</td></tr><tr><td>10</td><td>Master </td><td>Bahan SparePart </td><td>Konversi Satuan</td></tr><tr><td>11</td><td>Pembelian </td><td>PR</td><td>Tutup / Close PR</td></tr><tr><td>12</td><td>Pembelian </td><td>PO</td><td>Close PO (LPB Sparepart)</td></tr><tr><td>13</td><td>Pembelian </td><td>PR</td><td>Skip PO</td></tr><tr><td>14</td><td>Pembelian </td><td>LPB</td><td>Finalisasi LPB</td></tr><tr><td>15</td><td>Home </td><td>Job List </td><td>Cek Data Minus (Stock Opname)</td></tr><tr><td>16</td><td>Pembelian </td><td>DP - Bahan Baku <br>DP - Spare Part <br>DP - Packing <br>DP - Batu Bara</td><td>Dp > 1x <br>Hari JT <br>Hari UM </td></tr><tr><td>17</td><td>Pembelian </td><td>DP Angkutan Pembelian </td><td>Pindah Periode DP</td></tr><tr><td>18</td><td>Master </td><td>Bahan Baku </td><td>Master Data Khusus (Group Utuh, Avalan)</td></tr><tr><td>19</td><td>Archive </td><td>Revisi Nomor </td><td>Revisi Number</td></tr><tr><td>20</td><td>Limbah </td><td>Limbah</td><td>Kirim Link </td></tr><tr><td>21</td><td>Laporan Accounting </td><td>Penyusutan </td><td>Penyusutan </td></tr><tr><td>22</td><td>Master </td><td>User </td><td>IP Address</td></tr><tr><td>23</td><td>Produksi </td><td>Perbaikan Kartu </td><td>Perbaikan Kartu</td></tr><tr><td>24</td><td>Kas dan Bank </td><td>Bon Gantung </td><td>Request Kembali Tunai </td></tr><tr><td>25</td><td></td><td>PR</td><td>Karyawan dan Pengawas (PR)</td></tr><tr><td>26</td><td></td><td>LPB</td><td>LPB Barang WIP dan Jadi</td></tr></tbody></table>
+<table><thead><tr><th width="116.400146484375">No</th><th width="130.199951171875">Group</th><th>Modul</th><th>Fitur</th></tr></thead><tbody><tr><td>1</td><td>All Module </td><td>Laporan Minus <br>Laporan Bank Harian <br>Laporan PR Harian <br>Laporan Biaya FA Pemakaian <br>Laporan Biaya FA PP <br>Laporan Biaya Tahunan FA PP <br>Laporan Bon Gantung <br>Laporan Stock Materai <br>Laporan LPB Harian <br>Laporan Pengajuan Totalan <br>Laporan Kartu PR <br>Laporan Kartu PR Supplier <br>Laporan Faktur <br>Laporan Rekap Penerimaan IBS <br>Laporan Bon Gantung <br>Laporan Stock Materai <br>Laporan Produksi <br>Laporan Minyak <br>Laporan Limbah <br>Laporan Angkutan <br>Laporan Batu Bara <br>Laporan Stock Minus </td><td>Kirim Link</td></tr><tr><td>2</td><td>All Module </td><td>DP Bahan Baku <br>PO Packing <br>PO Batu Bara <br>Perintah bayar bahan baku <br>Perintah bayar bahan baku direksi <br>Perintah Bayar sparepart <br>Perintah Bayar Aktiva <br>Perintah Bayar Limbah <br>Perintah Bayar Lain <br>Perintah Bayar Kas Besar <br>Perintah Bayar Kas Kecil <br>Perintah Bayar Kas Operasional <br>Perintah Bayar Lain Bank <br>Perintah Bayar Packing <br>Perintah Bayar Batubara <br>Perintah Penagihan packing <br>Perintah Bayar Minyak <br>Bon Gantung <br>Bon Gantung kas besar <br>Bon Gantung kas kecil <br>Bon Materai <br>Perintah Bayar angkutan penjualan <br>Pengeluaran Limbah <br>Perintah Bayar Limbah <br>PR Aktiva <br>DP Aktiva <br>DP Fish Oil <br>DP Penjualan </td><td>Request Approval</td></tr><tr><td>3</td><td>Archive </td><td>Approval Limit</td><td>Approval Limit</td></tr><tr><td>4</td><td>Archive </td><td>Archive Database </td><td>Archive Database</td></tr><tr><td>5</td><td>Archive </td><td>Locking Period </td><td>Locking Period</td></tr><tr><td>6</td><td>Archive </td><td>COA Flow </td><td>COA Flow</td></tr><tr><td>7</td><td>Master </td><td>Cabang </td><td>COA Cabang</td></tr><tr><td>8</td><td>COA </td><td>Chart of Account </td><td>Chart of Account</td></tr><tr><td>9</td><td>Pembelian </td><td>LPB Bahan Baku </td><td>Import Data</td></tr><tr><td>10</td><td>Master </td><td>Bahan SparePart </td><td>Konversi Satuan</td></tr><tr><td>11</td><td>Pembelian </td><td>PR</td><td>Tutup / Close PR</td></tr><tr><td>12</td><td>Pembelian </td><td>PO</td><td>Close PO (LPB Sparepart)</td></tr><tr><td>13</td><td>Pembelian </td><td>PR</td><td>Skip PO</td></tr><tr><td>14</td><td>Pembelian </td><td>LPB</td><td>Finalisasi LPB</td></tr><tr><td>15</td><td>Home </td><td>Job List </td><td>Cek Data Minus (Stock Opname)</td></tr><tr><td>16</td><td>Pembelian </td><td>DP - Bahan Baku <br>DP - Spare Part <br>DP - Packing <br>DP - Batu Bara</td><td>Dp > 1x <br>Hari JT <br>Hari UM </td></tr><tr><td>17</td><td>Pembelian </td><td>DP Angkutan Pembelian </td><td>Pindah Periode DP</td></tr><tr><td>18</td><td>Master </td><td>Bahan Baku </td><td>Master Data Khusus (Group Utuh, Avalan)</td></tr><tr><td>19</td><td>Archive </td><td>Revisi Nomor </td><td>Revisi Number</td></tr><tr><td>20</td><td>Limbah </td><td>Limbah</td><td>Kirim Link </td></tr><tr><td>21</td><td>Laporan Accounting </td><td>Penyusutan </td><td>Penyusutan </td></tr><tr><td>22</td><td>Master </td><td>User </td><td>IP Address</td></tr><tr><td>23</td><td>Produksi </td><td>Perbaikan Kartu </td><td>Perbaikan Kartu</td></tr><tr><td>24</td><td>Kas dan Bank </td><td>Bon Gantung </td><td>Request Kembali Tunai </td></tr><tr><td>25</td><td></td><td>PR / LPB</td><td>Karyawan dan Pengawas (PR), LPB Barang WIP dan Jadi</td></tr></tbody></table>
 
 ***
 
-## 1. Kirim Link
+## 1. Modul: PR
 
-**Group:** All Module
-
-**Modul:** Laporan Minus, Laporan Bank Harian, Laporan PR Harian, Laporan Biaya FA Pemakaian, Laporan Biaya FA PP, Laporan Biaya Tahunan FA PP, Laporan Bon Gantung, Laporan Stock Materai, Laporan LPB Harian, Laporan Pengajuan Totalan, Laporan Kartu PR, Laporan Kartu PR Supplier, Laporan Faktur, Laporan Rekap Penerimaan IBS, Laporan Produksi, Laporan Minyak, Laporan Limbah, Laporan Angkutan, Laporan Batu Bara, Laporan Stock Minus
-
-**Fitur:** Kirim Link
+### Fitur: Kirim Link
 
 **Informasi:**
 
@@ -75,13 +71,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 2. Request Approval
+## 2. Modul: Approval
 
-**Group:** All Module
-
-**Modul:** DP Bahan Baku, PO Packing, PO Batu Bara, Perintah Bayar Bahan Baku, Perintah Bayar Bahan Baku Direksi, Perintah Bayar Sparepart, Perintah Bayar Aktiva, Perintah Bayar Limbah, Perintah Bayar Lain, Perintah Bayar Kas Besar, Perintah Bayar Kas Kecil, Perintah Bayar Kas Operasional, Perintah Bayar Lain Bank, Perintah Bayar Packing, Perintah Bayar Batubara, Perintah Penagihan Packing, Perintah Bayar Minyak, Bon Gantung, Bon Gantung Kas Besar, Bon Gantung Kas Kecil, Bon Materai, Perintah Bayar Angkutan Penjualan, Pengeluaran Limbah, PR Aktiva, DP Aktiva, DP Fish Oil, DP Penjualan
-
-**Fitur:** Request Approval
+### Fitur: Request Approval
 
 **Informasi:**
 
@@ -124,13 +116,7 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 3. Approval Limit
-
-**Group:** Archive
-
-**Modul:** Approval Limit
-
-**Fitur:** Approval Limit
+### Fitur: Approval Limit
 
 **Informasi:**
 
@@ -164,13 +150,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 4. Archive Database
+## 3. Modul: Penguncian dan Pengarsipan
 
-**Group:** Archive
-
-**Modul:** Archive Database
-
-**Fitur:** Archive Database
+### Fitur: Archive Database
 
 **Informasi:**
 
@@ -212,13 +194,7 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 5. Locking Period
-
-**Group:** Archive
-
-**Modul:** Locking Period
-
-**Fitur:** Locking Period
+### Fitur: Locking Period
 
 **Informasi:**
 
@@ -256,13 +232,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 6. COA Flow
+## 4. Modul: Akuntansi
 
-**Group:** Archive
-
-**Modul:** COA Flow
-
-**Fitur:** COA Flow
+### Fitur: COA Flow
 
 **Informasi:**
 
@@ -292,13 +264,7 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 7. COA Cabang
-
-**Group:** Master
-
-**Modul:** Cabang
-
-**Fitur:** COA Cabang
+### Fitur: COA Cabang
 
 **Informasi:**
 
@@ -324,13 +290,7 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 8. Chart of Account
-
-**Group:** COA
-
-**Modul:** Chart of Account
-
-**Fitur:** Chart of Account
+### Fitur: Chart of Account
 
 **Informasi:**
 
@@ -358,13 +318,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 9. Import Data
+## 5. Modul: Pembelian (LPB dan Bank)
 
-**Group:** Pembelian
-
-**Modul:** LPB Bahan Baku
-
-**Fitur:** Import Data
+### Fitur: Import Data
 
 **Informasi:**
 
@@ -400,13 +356,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 10. Konversi Satuan
+## 6. Modul: Sparepart
 
-**Group:** Master
-
-**Modul:** Bahan SparePart
-
-**Fitur:** Konversi Satuan
+### Fitur: Konversi Satuan
 
 **Informasi:**
 
@@ -436,13 +388,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 11. Tutup / Close PR
+## 7. Modul: PR dan PO
 
-**Group:** Pembelian
-
-**Modul:** PR
-
-**Fitur:** Tutup / Close PR
+### Fitur: Tutup / Close PR
 
 **Informasi:**
 
@@ -469,13 +417,7 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 * Hanya mematikan gantungan agar proses selanjutnya bisa berjalan. **Tidak ada jurnal** yang dihasilkan atau menggantung.
 
-## 12. Close PO (LPB Sparepart)
-
-**Group:** Pembelian
-
-**Modul:** PO
-
-**Fitur:** Close PO (LPB Sparepart)
+### Fitur: Close PO (LPB Sparepart)
 
 **Informasi:**
 
@@ -499,13 +441,7 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 * Bila PO di-close, **LPB yang sudah ada tetap harus dilanjutkan.** Tidak ada jurnal yang menggantung.
 
-## 13. Skip PO
-
-**Group:** Pembelian
-
-**Modul:** PR
-
-**Fitur:** Skip PO
+### Fitur: Skip PO
 
 **Informasi:**
 
@@ -533,13 +469,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 14. Finalisasi LPB
+## 8. Modul: LPB
 
-**Group:** Pembelian
-
-**Modul:** LPB
-
-**Fitur:** Finalisasi LPB
+### Fitur: Finalisasi LPB
 
 **Informasi:**
 
@@ -568,13 +500,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 15. Cek Data Minus (Stock Opname)
+## 9. Modul: Stok
 
-**Group:** Home
-
-**Modul:** Job List
-
-**Fitur:** Cek Data Minus (Stock Opname)
+### Fitur: Cek Data Minus (Stock Opname)
 
 **Informasi:**
 
@@ -611,13 +539,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 16. Filter DP > 1, Hari JT, Hari UM
+## 10. Modul: Uang Muka (DP)
 
-**Group:** Pembelian
-
-**Modul:** DP - Bahan Baku, DP - Spare Part, DP - Packing, DP - Batu Bara
-
-**Fitur:** Filter DP > 1, Hari JT, Hari UM
+### Fitur: Filter DP > 1, Hari JT, Hari UM
 
 **Informasi:**
 
@@ -645,13 +569,7 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 * DP dikaitkan ke **Perintah Bayar**.
 * Terhubung dengan **Request Approval** (DP bahan baku, aktiva, Fish Oil, penjualan) dan **Pindah Periode DP**.
 
-## 17. Pindah Periode DP
-
-**Group:** Pembelian
-
-**Modul:** DP Angkutan Pembelian
-
-**Fitur:** Pindah Periode DP
+### Fitur: Pindah Periode DP
 
 **Informasi:**
 
@@ -677,13 +595,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 18. Master Data Khusus (Group Utuh, Avalan, Avalan Tuna, Avalan Udang)
+## 11. Modul: Master Data
 
-**Group:** Master
-
-**Modul:** Bahan Baku
-
-**Fitur:** Master Data Khusus (Group Utuh, Avalan, Avalan Tuna, Avalan Udang)
+### Fitur: Master Data Khusus (Group Utuh, Avalan, Avalan Tuna, Avalan Udang)
 
 **Informasi:**
 
@@ -710,13 +624,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 19. Revisi Number
+## 12. Modul: Kontrol
 
-**Group:** Archive
-
-**Modul:** Revisi Nomor
-
-**Fitur:** Revisi Number
+### Fitur: Revisi Number
 
 **Informasi:**
 
@@ -742,13 +652,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 20. Pengeluaran Limbah
+## 13. Modul: Limbah
 
-**Group:** Limbah
-
-**Modul:** Limbah
-
-**Fitur:** Pengeluaran Limbah
+### Fitur: Pengeluaran Limbah
 
 **Informasi:**
 
@@ -777,13 +683,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 21. Laporan Penyusutan dan Cut Off Aktiva
+## 14. Modul: Aktiva
 
-**Group:** Laporan Accounting
-
-**Modul:** Penyusutan
-
-**Fitur:** Laporan Penyusutan dan Cut Off Aktiva
+### Fitur: Laporan Penyusutan dan Cut Off Aktiva
 
 **Informasi:**
 
@@ -814,13 +716,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 22. IP Address
+## 15. Modul: Keamanan
 
-**Group:** Master
-
-**Modul:** User
-
-**Fitur:** IP Address
+### Fitur: IP Address
 
 **Informasi:**
 
@@ -848,13 +746,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 23. Perbaikan Kartu
+## 16. Modul: Stok
 
-**Group:** Produksi
-
-**Modul:** Perbaikan Kartu
-
-**Fitur:** Perbaikan Kartu
+### Fitur: Perbaikan Kartu
 
 **Informasi:**
 
@@ -880,13 +774,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 24. Bon Gantung dan Tanggal Kasbon
+## 17. Modul: Kasir
 
-**Group:** Kas dan Bank
-
-**Modul:** Bon Gantung
-
-**Fitur:** Bon Gantung dan Tanggal Kasbon
+### Fitur: Bon Gantung dan Tanggal Kasbon
 
 **Informasi:**
 
@@ -915,13 +805,9 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 ***
 
-## 25. Karyawan dan Pengawas (PR)
+## 18. Modul: PR dan LPB
 
-**Group:** -
-
-**Modul:** PR
-
-**Fitur:** Karyawan dan Pengawas (PR)
+### Fitur: Karyawan dan Pengawas (PR)
 
 **Informasi:**
 
@@ -945,13 +831,7 @@ Sumber: dokumentasi GitHub (`dokumentasi-fitur.md`, FAQ) dan jawaban pada dokume
 
 * Tidak memengaruhi approval atau laporan.
 
-## 26. LPB Barang WIP dan Jadi
-
-**Group:** -
-
-**Modul:** LPB
-
-**Fitur:** LPB Barang WIP dan Jadi
+### Fitur: LPB Barang WIP dan Jadi
 
 **Informasi:**
 
