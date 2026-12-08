@@ -967,21 +967,3 @@
 **5. Pengaruh terhadap transaksi atau modul lain**
 
 * Menambah kartu stock WIP dan Jadi.
-
-***
-
-## Catatan Review
-
-### A. Hal yang sudah dikonfirmasi
-
-Semua perbedaan antar sumber sebelumnya sudah dikonfirmasi dan isinya diperbarui di dokumen ini: pelaksana Archive dan Locking (perusahaan menghubungi Pak Theo), fungsi Archive, pengirim Kirim Link, fungsi Approval Limit, COA Cabang, dan fungsi Locking Period.
-
-### B. Informasi yang belum ada jawabannya
-
-Belum ada jawaban pada dokumen pertanyaan untuk: cara user bekerja sebelum fitur dibuat (hampir semua fitur), langkah penggunaan Skip PO, DP, Pindah Periode DP, Master Data Khusus, Bon Gantung; Rate (PO); Konversi LPB; Export Faktur; Laporan History Delete; Laporan FA (arti FA, PP, KPP, alokasi); dan daftar bug (Locking Periode, Cek Data Minus saat buat opname, Ongkos Angkut Penjualan Tentatif, Laporan Tahunan Biaya FA).
-
-### C. Perubahan dari versi GitHub sebelumnya
-
-* Daftar fitur Kirim Link yang tertulis dua kali sudah digabung menjadi satu.
-* Setiap fitur kini memakai format Modul, Fitur, dan 5 informasi yang sama.
-* Isi FAQ (IP Address, tanggal kasbon, import, buku pembantu) digabung ke fitur terkait.
