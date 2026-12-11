@@ -718,7 +718,7 @@
 
 **1. Mengapa fitur dibuat dan masalah apa yang diselesaikan**
 
-* Belum terdokumentasi.
+* \-&#x20;
 
 **2. Apa fungsi utama fitur**
 
