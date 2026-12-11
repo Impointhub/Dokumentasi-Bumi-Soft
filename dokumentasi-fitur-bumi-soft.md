@@ -306,7 +306,7 @@
 
 **4. Aturan dan batasan**
 
-* Belum terdokumentasi.
+* \-&#x20;
 
 **5. Pengaruh terhadap transaksi atau modul lain**
 
@@ -693,7 +693,7 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Belum terdokumentasi.
+* \-
 
 **4. Aturan dan batasan**
 
@@ -730,11 +730,11 @@
 
 **4. Aturan dan batasan**
 
-* Belum terdokumentasi.
+* \-
 
 **5. Pengaruh terhadap transaksi atau modul lain**
 
-* Tidak ada.
+* \-
 
 ***
 
@@ -758,7 +758,11 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Belum terdokumentasi.
+* Klik Modul Limbah&#x20;
+* Klik Pengeluaran Limbah&#x20;
+* Klik create&#x20;
+* Isi data limbah&#x20;
+* klik save&#x20;
 
 **4. Aturan dan batasan**
 
@@ -822,7 +826,7 @@
 
 **1. Mengapa fitur dibuat dan masalah apa yang diselesaikan**
 
-* User perlu meminta approval untuk bisa mengakses Bumi Soft bila memakai IP yang tidak terdaftar. Alasan rinci: Belum terdokumentasi.
+* User perlu meminta approval untuk bisa mengakses Bumi Soft bila memakai IP yang tidak terdaftar.
 
 **2. Apa fungsi utama fitur**
 
@@ -897,7 +901,7 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Belum terdokumentasi.
+* \-&#x20;
 
 **4. Aturan dan batasan**
 
@@ -931,7 +935,7 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Belum terdokumentasi.
+* \-
 
 **4. Aturan dan batasan**
 
@@ -961,7 +965,7 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Belum terdokumentasi.
+* \-&#x20;
 
 **4. Aturan dan batasan**
 
