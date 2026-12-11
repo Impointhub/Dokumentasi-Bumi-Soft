@@ -25,7 +25,6 @@
 * Fitur ini dibuat agar user bisa membagikan laporan ke direksi lewat email, berupa link ke laporan yang datanya live di program.
 * Alasan pengiriman bergantung pada user dan direksi yang dipilih. Tidak ada satu alasan baku.
 * Contoh kebutuhan khusus: daftar pada Laporan Pembayaran Approval selalu dikirim ke Pak Putra sesuai request staff.
-* Cara yang dipakai user sebelum fitur ini ada: Belum terdokumentasi.
 
 **2. Apa fungsi utama fitur**
 
@@ -64,7 +63,6 @@
 **5. Pengaruh terhadap transaksi atau modul lain**
 
 * Fitur hanya membagikan tampilan laporan, bukan membuat atau mengubah transaksi. Setiap perubahan transaksi langsung terlihat di link karena datanya live.
-* Dampak ke modul lain: Belum terdokumentasi.
 
 ***
 
@@ -82,7 +80,6 @@
 
 * Direksi sering berada di luar kantor, sehingga approval perlu bisa dikirim lewat email.
 * Direksi sering punya jadwal khusus untuk approval, sehingga semua form yang butuh approval perlu bisa langsung di-approve sekaligus.
-* Alasan lain dan cara approval sebelum fitur ini: Belum terdokumentasi.
 
 **2. Apa fungsi utama fitur**
 
@@ -113,7 +110,6 @@
 * Dokumen terkunci selama menunggu keputusan direksi, dan harus diajukan ulang bila diedit.
 * Terkait **Locking Period**: dokumen di periode terkunci tidak bisa diajukan.
 * Terkait **Approval Limit**: membatasi jumlah form per email.
-* Dampak ke proses lanjutan setelah Approved: Belum terdokumentasi.
 
 ***
 
@@ -130,7 +126,6 @@
 **1. Mengapa fitur dibuat dan masalah apa yang diselesaikan**
 
 * Membatasi total form yang akan diapprove oleh direksi, maksimal 10 form per email.
-* Alasan bisnis rinci: Belum terdokumentasi.
 
 **2. Apa fungsi utama fitur**
 
@@ -170,7 +165,6 @@
 **1. Mengapa fitur dibuat dan masalah apa yang diselesaikan**
 
 * Untuk mengunci transaksi pada periode tertentu, dengan hasil data yang dapat diekspor dan disimpan pada laptop lain.
-* Alasan rinci (audit, pajak, performa): Belum terdokumentasi.
 
 **2. Apa fungsi utama fitur**
 
@@ -201,7 +195,6 @@
 
 * Transaksi pada periode archive tidak bisa diedit, dihapus, diimport, atau diajukan approval.
 * Saldo akhir menjadi saldo awal periode berikutnya.
-* Hubungan dengan DP yang belum lunas, bon gantung terbuka, atau stok minus saat archive: Belum terdokumentasi (namun archive ditolak bila ada dokumen gantungan).
 
 ***
 
@@ -281,7 +274,6 @@
 **5. Pengaruh terhadap transaksi atau modul lain**
 
 * Menentukan akun jurnal otomatis pada semua fitur transaksi. Transaksi yang sudah ada tidak berubah.
-* Dampak ke Buku Besar saat flow diubah: Belum terdokumentasi.
 
 ***
 
@@ -297,7 +289,7 @@
 
 **1. Mengapa fitur dibuat dan masalah apa yang diselesaikan**
 
-* Belum terdokumentasi.
+* \-
 
 **2. Apa fungsi utama fitur**
 
@@ -305,7 +297,12 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Tidak ada, karena fitur tidak digunakan.
+* Klik Modul Master&#x20;
+* Klik Menu Cabang&#x20;
+* Klik create&#x20;
+* Isikan data Kode dan Nama coa&#x20;
+* Pilih Coa&#x20;
+* Klik save&#x20;
 
 **4. Aturan dan batasan**
 
@@ -313,7 +310,7 @@
 
 **5. Pengaruh terhadap transaksi atau modul lain**
 
-* Tidak ada, karena fitur tidak digunakan.
+* \-
 
 ***
 
@@ -338,7 +335,12 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Belum terdokumentasi.
+* Klik Modul Laporan Accounting&#x20;
+* Klik Menu COA&#x20;
+* Klik tombol tambah data&#x20;
+* Pilih subhead&#x20;
+* Isikan nomor COA&#x20;
+* Isi nama coa&#x20;
 
 **4. Aturan dan batasan**
 
@@ -347,7 +349,7 @@
 
 **5. Pengaruh terhadap transaksi atau modul lain**
 
-* Menjadi dasar akun pada **COA Flow** dan laporan Buku Besar. Dampak edit COA terhadap transaksi lama: Belum terdokumentasi.
+* Menjadi dasar akun pada **COA Flow** dan laporan Buku Besar.
 
 ***
 
@@ -364,7 +366,6 @@
 **1. Mengapa fitur dibuat dan masalah apa yang diselesaikan**
 
 * Format file yang diimport ditentukan oleh pihak pembelian.
-* Alasan dibuat dan cara input sebelum fitur ini: Belum terdokumentasi.
 
 **2. Apa fungsi utama fitur**
 
@@ -424,8 +425,7 @@
 
 **5. Pengaruh terhadap transaksi atau modul lain**
 
-* **Laporan selalu memakai satuan utama.**
-* Pengaruh ke PO, LPB, dan stok: Belum terdokumentasi.
+* Laporan selalu memakai satuan utama.
 
 ***
 
@@ -512,7 +512,7 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Belum terdokumentasi.
+* \-&#x20;
 
 **4. Aturan dan batasan**
 
@@ -522,7 +522,7 @@
 
 **5. Pengaruh terhadap transaksi atau modul lain**
 
-* PR bisa langsung ke LPB tanpa PO. Dampak lain: Belum terdokumentasi.
+* PR bisa langsung ke LPB tanpa PO.
 
 ***
 
@@ -538,7 +538,7 @@
 
 **1. Mengapa fitur dibuat dan masalah apa yang diselesaikan**
 
-* Diminta pihak pembelian dengan role masing-masing. Alasan rinci: Belum terdokumentasi.
+* Diminta pihak pembelian dengan role masing-masing.
 
 **2. Apa fungsi utama fitur**
 
@@ -600,7 +600,6 @@
 
 * **Locking Period:** periode terkunci tidak ikut dihitung ulang.
 * **Kirim Link:** Laporan Stock Minus bisa dikirim ke direksi, tetapi penerima tidak bisa langsung membuat opname.
-* Pengaruh opname ke jurnal otomatis: Belum terdokumentasi.
 
 ***
 
@@ -624,7 +623,10 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Belum terdokumentasi.
+* Masuk ke menu DP&#x20;
+* Klik checkbox DP > 1x&#x20;
+* Isi hari JT&#x20;
+* Isi hari UM&#x20;
 
 **4. Aturan dan batasan**
 
@@ -650,7 +652,7 @@
 
 **1. Mengapa fitur dibuat dan masalah apa yang diselesaikan**
 
-* Belum terdokumentasi.
+* Pada saat tutup periode ada dp yang masih ada sisa sehingga fitur ini diperlukan agar dp tetap bisa ditarik pada periode selanjutnya&#x20;
 
 **2. Apa fungsi utama fitur**
 
@@ -658,11 +660,12 @@
 
 **3. Langkah-langkah penggunaan**
 
-* Belum terdokumentasi.
+* Klik Modul Pembelian&#x20;
+* Klik Menu DP Angkut Pembelian&#x20;
 
 **4. Aturan dan batasan**
 
-* Belum terdokumentasi.
+* \-&#x20;
 
 **5. Pengaruh terhadap transaksi atau modul lain**
 
